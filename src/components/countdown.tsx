@@ -35,13 +35,13 @@ export default function Countdown({ targetISO }: { targetISO: string }) {
   ];
 
   return (
-    <div className="grid grid-cols-4 gap-4 max-w-lg w-full">
+    <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-lg w-full">
       {items.map((it) => (
         <div
           key={it.label}
-          className="bg-primary-section p-4 rounded-lg shadow-lg"
+          className="bg-white/5 border border-white/10 p-4 rounded-lg shadow-[0_0_18px_rgba(255,107,78,0.18)] backdrop-blur"
         >
-          <div className="text-3xl md:text-4xl font-bold text-primary-highlight">
+          <div className="text-3xl md:text-4xl font-bold font-mono text-primary-highlight">
             {it.value}
           </div>
           <div className="text-sm text-primary-subtext capitalize">
@@ -52,4 +52,3 @@ export default function Countdown({ targetISO }: { targetISO: string }) {
     </div>
   );
 }
-

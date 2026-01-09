@@ -1,19 +1,24 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/**/*.{js,ts,jsx,tsx,mdx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
     extend: {
       colors: {
-        "primary-background": "#060B14",
-        "primary-section": "#0E1729",
-        "primary-text": "#E5E7EB",
-        "primary-subtext": "#8AA0B8",
-        "primary-highlight": "#22D3EE",
-        "primary-cta": "#6366F1",
+        "primary-background": "#050816",
+        "primary-section": "#0A0F29",
+        "primary-text": "#FFFFFF",
+        "primary-subtext": "#94A3B8",
+        "primary-highlight": "#FF6B4E",
+        "primary-cta": "#FF6B4E",
         "primary-accent": "#4F46E5",
+      },
+      fontFamily: {
+        sans: ["Inter", "sans-serif"],
+        mono: ["Fira Code", "monospace"],
       },
       keyframes: {
         "slide-up": {
@@ -28,5 +33,3 @@ module.exports = {
   },
   plugins: [],
 };
-
-

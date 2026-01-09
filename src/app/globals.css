@@ -2,10 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  :root {
+    --primary-background: #050816;
+    --primary-section: #0a0f29;
+    --primary-highlight: #ff6b4e;
+    --primary-cta: #ff6b4e;
+    --primary-accent: #4f46e5;
+    --primary-subtext: #94a3b8;
+    --primary-text: #ffffff;
+  }
+}
+
 @layer components {
   .btn-primary {
     @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3 text-base font-semibold
-      bg-primary-cta text-white shadow-[0_0_24px_rgba(99,102,241,0.45)]
-      transition hover:shadow-[0_0_40px_rgba(34,211,238,0.45)] hover:-translate-y-0.5;
+      bg-primary-cta text-white shadow-[0_0_20px_rgba(255,107,78,0.4)]
+      transition hover:shadow-[0_0_34px_rgba(255,107,78,0.6)] hover:-translate-y-0.5;
+  }
+
+  .section-title {
+    @apply text-2xl md:text-3xl font-bold tracking-tight text-primary-text;
+  }
+
+  .title-underline {
+    @apply mt-3 h-1 w-12 rounded-full bg-primary-highlight;
   }
 }
