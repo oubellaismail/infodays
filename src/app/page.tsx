@@ -13,10 +13,7 @@ export default function Home() {
         id="hero"
         className="relative min-h-screen flex flex-col items-center justify-center px-6 text-center gap-12"
       >
-        <p className="text-4xl md:text-6xl font-black tracking-[0.15em] text-transparent bg-clip-text bg-gradient-to-b from-[#ff8a72] to-[#ff5a3f] drop-shadow-[0_0_24px_rgba(255,107,78,0.75)] animate-breathe motion-safe:animate-slide-up">
-          Coming Soon
-        </p>
-
+        <div className="flex items-center gap-4 motion-safe:animate-slide-up"> <p className="text-4xl md:text-6xl font-black tracking-[0.3em] uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#ff6b4e] via-[ #ff8e7a] to-[#ff6b4e] drop-shadow-[0_0_28px_rgba(255,107,78,0.8)] animate-breathe"> Coming Soon </p> </div>
         <div className="motion-safe:animate-slide-up [animation-delay:200ms]">
           <Image
             src="/images/infodays-logo.png"
@@ -28,8 +25,8 @@ export default function Home() {
           />
         </div>
 
-        <h1 className="text-4xl md:text-7xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white to-slate-400 opacity-90 motion-safe:animate-slide-up [animation-delay:400ms]">
-          Info Days 2025
+        <h1 className="text-4xl md:text-7xl font-semibold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white to-slate-400 opacity-90 motion-safe:animate-slide-up [animation-delay:400ms]">
+          Info Days {new Date().getFullYear()}
         </h1>
       </section>
     </main>
