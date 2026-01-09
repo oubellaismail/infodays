@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Instagram, Linkedin, Mail } from "lucide-react";
+import { Instagram, Linkedin, Mail, MessageSquare } from "lucide-react";
 
 export default function Home() {
   return (
@@ -34,14 +34,14 @@ export default function Home() {
       <footer className="absolute bottom-8 w-full px-6 motion-safe:animate-slide-up [animation-delay:600ms]">
         <div className="flex flex-wrap items-center justify-center gap-8 text-xs md:text-sm font-medium text-white/40">
           <a
-            href="mailto:info@yourdomain.com"
+            href="mailto:contact@infodays.net"
             className="inline-flex items-center gap-2 transition hover:text-primary-highlight"
           >
             <Mail className="h-4 w-4" aria-hidden="true" />
-            info@yourdomain.com
+            contact@infodays.net
           </a>
           <a
-            href="https://instagram.com/infodays"
+            href="https://www.instagram.com/info_day_apps/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 transition hover:text-primary-highlight"
@@ -50,13 +50,22 @@ export default function Home() {
             @infodays
           </a>
           <a
-            href="https://www.linkedin.com/company/infodays"
+            href="https://www.linkedin.com/company/appsclub-ensaa/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 transition hover:text-primary-highlight"
           >
             <Linkedin className="h-4 w-4" aria-hidden="true" />
-            Info Days 2026
+            Info Days
+          </a>
+          <a
+            href="https://wa.me/212708788074"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 transition hover:text-primary-highlight"
+          >
+            <MessageSquare className="h-4 w-4" aria-hidden="true" />
+            +212 70-8788074
           </a>
         </div>
       </footer>
