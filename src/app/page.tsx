@@ -14,7 +14,11 @@ export default function Home() {
         id="hero"
         className="relative min-h-screen flex flex-col items-center justify-center px-6 text-center gap-12"
       >
-        <div className="flex items-center gap-4 motion-safe:animate-slide-up"> <p className="text-4xl md:text-6xl font-black tracking-[0.3em] uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#ff6b4e] via-[ #ff8e7a] to-[#ff6b4e] drop-shadow-[0_0_28px_rgba(255,107,78,0.8)] animate-breathe"> Coming Soon </p> </div>
+        <div className="flex items-center gap-4 motion-safe:animate-slide-up">
+          <p className="text-5xl md:text-7xl font-black tracking-[0.3em] uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#ff6b4e] via-[#ff8e7a] to-[#ff6b4e] drop-shadow-[0_0_28px_rgba(255,107,78,0.8)] animate-breathe">
+            Coming Soon
+          </p>
+        </div>
         <div className="motion-safe:animate-slide-up [animation-delay:200ms]">
           <Image
             src="/images/infodays-bg.png"
@@ -26,9 +30,19 @@ export default function Home() {
           />
         </div>
 
-        <h1 className="text-4xl md:text-7xl font-semibold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white to-slate-400 opacity-90 motion-safe:animate-slide-up [animation-delay:400ms]">
-          Info Days {new Date().getFullYear()}
-        </h1>
+        <div className="flex flex-col items-center gap-3 motion-safe:animate-slide-up [animation-delay:400ms]">
+          <div className="relative inline-flex items-start">
+            <h1 className="text-3xl md:text-6xl font-semibold tracking-[0.25em] uppercase text-transparent bg-clip-text bg-gradient-to-b from-white to-slate-400 opacity-90">
+              Info Days
+            </h1>
+            <span className="absolute -right-6 -top-3 md:-right-7 md:-top-4 rounded-full border border-[0.5px] border-[#ff6b4e]/50 bg-white/5 px-2 py-0.5 text-[10px] font-bold text-[#ff6b4e] shadow-[0_0_10px_rgba(255,107,78,0.35)] backdrop-blur-sm">
+              2ND
+            </span>
+          </div>
+          <p className="text-[10px] md:text-sm font-semibold tracking-[0.2em] md:tracking-[0.25em] uppercase whitespace-nowrap text-transparent bg-clip-text bg-gradient-to-b from-white to-slate-400 opacity-90">
+            Second Edition
+          </p>
+        </div>
       </section>
 
       <footer className="absolute bottom-8 w-full px-6 motion-safe:animate-slide-up [animation-delay:600ms]">
