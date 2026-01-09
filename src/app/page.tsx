@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Instagram, Linkedin, Mail } from "lucide-react";
 
 export default function Home() {
   return (
@@ -16,7 +17,7 @@ export default function Home() {
         <div className="flex items-center gap-4 motion-safe:animate-slide-up"> <p className="text-4xl md:text-6xl font-black tracking-[0.3em] uppercase text-transparent bg-clip-text bg-gradient-to-r from-[#ff6b4e] via-[ #ff8e7a] to-[#ff6b4e] drop-shadow-[0_0_28px_rgba(255,107,78,0.8)] animate-breathe"> Coming Soon </p> </div>
         <div className="motion-safe:animate-slide-up [animation-delay:200ms]">
           <Image
-            src="/images/infodays-logo.png"
+            src="/images/infodays-bg.png"
             alt="Info Days 2025 Logo"
             width={250}
             height={250}
@@ -29,6 +30,36 @@ export default function Home() {
           Info Days {new Date().getFullYear()}
         </h1>
       </section>
+
+      <footer className="absolute bottom-8 w-full px-6 motion-safe:animate-slide-up [animation-delay:600ms]">
+        <div className="flex flex-wrap items-center justify-center gap-8 text-xs md:text-sm font-medium text-white/40">
+          <a
+            href="mailto:info@yourdomain.com"
+            className="inline-flex items-center gap-2 transition hover:text-primary-highlight"
+          >
+            <Mail className="h-4 w-4" aria-hidden="true" />
+            info@yourdomain.com
+          </a>
+          <a
+            href="https://instagram.com/infodays"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 transition hover:text-primary-highlight"
+          >
+            <Instagram className="h-4 w-4" aria-hidden="true" />
+            @infodays
+          </a>
+          <a
+            href="https://www.linkedin.com/company/infodays"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 transition hover:text-primary-highlight"
+          >
+            <Linkedin className="h-4 w-4" aria-hidden="true" />
+            Info Days 2026
+          </a>
+        </div>
+      </footer>
     </main>
   );
 }
